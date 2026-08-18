@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Manager</string>
+    <string name="add_task">Add new task</string>
+    <string name="edit_task">Edit task</string>
+    <string name="delete_task">Delete task</string>
+    <string name="mark_complete">Mark task as complete</string>
+    <string name="reopen_task">Reopen task</string>
+    <string name="task_status_pending">Pending task</string>
+    <string name="task_status_completed">Completed task</string>
+    <string name="refresh_tasks">Refresh task list</string>
+    <string name="save_task">Save task</string>
+    <string name="cancel">Cancel</string>
+</resources>
